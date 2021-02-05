@@ -1,0 +1,8 @@
+Lektion 1.
+Arbetat med att ta fram olika idéer till projektet och hur dessa modeller av appar kan kopplas till olika kunskapskrav som måste nås.
+
+Lektion 2.
+Arbetat med skiss för "Sysslor för familjen" och skapat en överliggande plan på hur webbsidan kommer att se ut. Har även skapat ett ER-diagram över programmet inför nästa lektion, ett diagram som innehåller både "många-till-många" kardinalitet och "en-till-många".
+
+Lektion 3.
+Arbetat med skapande av databas för webbserverapplikationen med ett flertal tabeller för olika funktioner.
