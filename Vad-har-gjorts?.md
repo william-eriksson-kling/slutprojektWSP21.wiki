@@ -8,4 +8,4 @@ Lektion 3.
 Arbetat med skapande av databas för webbserverapplikationen med ett flertal tabeller för olika funktioner.
 
 Lektion 4.
-Arbetat med "grundkoden" för applikationen (inkl. några funktioner och nav för layout). Implementerar inte användare till en början för att enklare testa olika funktioner. 
+Arbetat med "grundkoden" för applikationen (inkl. några funktioner och nav för layout). Implementerar inte användare till en början för att enklare testa olika funktioner. Även läst på om olika funktioner som kan användas senare.
