@@ -9,3 +9,6 @@ Arbetat med skapande av databas för webbserverapplikationen med ett flertal tab
 
 Lektion 4.
 Arbetat med "grundkoden" för applikationen (inkl. några funktioner och nav för layout). Implementerar inte användare till en början för att enklare testa olika funktioner. Även läst på om olika funktioner som kan användas senare.
+
+Lektion 5. 
+Fortsatt arbete med kod för att lägga till dag/syssla inom ett team. Har även fortsatt påläsning om nya funktioner eller lösningar till problem som uppkommer.
