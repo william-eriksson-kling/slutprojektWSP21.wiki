@@ -12,3 +12,6 @@ Arbetat med "grundkoden" för applikationen (inkl. några funktioner och nav fö
 
 Lektion 5. 
 Fortsatt arbete med kod för att lägga till dag/syssla inom ett team. Har även fortsatt påläsning om nya funktioner eller lösningar till problem som uppkommer.
+
+Lektion 7. 
+Lagt till sidor och kod för att kunna läsa dagar/sysslor. Ska fortsätta arbetet med koppling av många-till-många för days och todos.
