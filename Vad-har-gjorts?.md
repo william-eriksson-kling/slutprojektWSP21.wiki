@@ -15,3 +15,10 @@ Fortsatt arbete med kod för att lägga till dag/syssla inom ett team. Har även
 
 Lektion 7. 
 Lagt till sidor och kod för att kunna läsa dagar/sysslor. Ska fortsätta arbetet med koppling av många-till-många för days och todos.
+
+
+
+Att göra under kompletteringen:
+* Felmeddelanden och säkerhet (ex. om du inte är inloggad eller inte skriver in all data som behövs)
+* Yardoc + model.rb
+* Ev. Förbättra anteckningar/dagbok
