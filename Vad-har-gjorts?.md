@@ -34,3 +34,4 @@ Att göra under kompletteringen:
 * Felmeddelanden och säkerhet, ex. om du inte är inloggad eller inte skriver in all data som behövs (validation, authorization)
 * Yardoc + model.rb (MVC)
 * Ev. Förbättra anteckningar/dagbok
+* Bugg med lista över todos
