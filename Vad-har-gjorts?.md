@@ -9,30 +9,28 @@ Lektion 3 (5/2).
 Har under hela lektionen lagt tiden på skapandet av fungerande databas för webbserverapplikationen, där tabeller och attribut följer ett bestämt ER-diagram.
 
 Lektion 4 (12/2).
-Har arbetat med strukturering av mappar för projektet, alltså skapandet av misc-/public-/views-mapp. Har även skapat slim-filer för CRUD av dagar och sysslor (days och todos), där namnen följer RESTful routes bestämda utifrån funktionen.
-
-Arbetat med "grundkoden" för applikationen (inkl. några funktioner och nav för layout). Implementerar inte användare till en början för att enklare testa olika funktioner. Även läst på om olika funktioner som kan användas senare.
+Har arbetat med strukturering av mappar för projektet, alltså skapandet av misc-/public-/views-mapp. Har även skapat slim-filer för CRUD av dagar och sysslor (days och todos), där namnen följer RESTful routes bestämda utifrån funktionen (exempelvis dynamisk route för dagar och todos eller index för lista över dagar). Med hjälp templating för slim så är "html-delen" klart. Har även börjat skriva "lättare kod" för HTTP-metoder i app.rb, framförallt för index och inloggning för client. Trots att funktionen för användare finns valde jag i slutet av lektionen att inte implementera det än. Detta för att snabbare och enklare kunna testa webbapplikationen mellan server och client. Har även under denna lektion fortsatt påläsning om funktioner som kan komma att behövas.
 
 Lektion 5 (26/2). 
-Fortsatt arbete med kod för att lägga till dag/syssla. Har även fortsatt påläsning om nya funktioner eller lösningar till problem som uppkommer. 
+Har arbetat med HTTP-metoder och slim-kod för att skapa nya dagar och sysslor. För nya dagar krävs det datum, siffror som sedan kopplas till sysslor genom en "många-till-många" kardinalitet (man skriver in samma datum vid skapandet av ny syssla). Har även fortsatt påläsning om nya funktioner eller lösningar till problem som uppkommer. Stötte på några mindre problem som berodde på felskriven kod (kunde lösas ganska enkelt efter noggrannare granskning av koden)
 
 Lektion 6 (12/3). 
-Lagt till sidor och kod för att kunna läsa dagar/sysslor. Ska fortsätta arbetet med koppling av många-till-många för days och todos. Valt att inte implementera teams förrän projektet är "klart", för att inte behöva arbeta med två många-till-många parallellt.
+Har programmerat kod för att kunna läsa specifika dagar och information om en specifik syssla (show och dynamisk route). Har fortsatt arbetet med "många-till-många" relation mellan days och todos och valt att tills vidare hoppa över teams/familjer (fokusera på todos för individuella clienter). Stötte även på problem med namngivningen för tabeller och enstaka attribut, så har åtgärdat detta med namnbyten. Detta betyder även att alla entiteter inte följer ER-diagrammet (ändrat namn eller tagits bort).
 
 Lektion 7 (19/3)
-Har haft problem med visad lista för dagar/sysslor, löst sig
+Uppkom problem med visning av lista över dagar/sysslor. Detta grundade sig i felskriven SQL-argument samt ett mindre fel för dictionaries (felskriven nyckel). Lyckades lösa sig.
 
 Lektion 8 (26/3)
-Skapar och arbetar med show och delete för todos för en specifik dag
+Har skapat och arbetat med show/delete för todos inom en dynamisk route (specifik dag). Arbetet påbörjades förra lektionen men stoppades av problemet med listorna. Har även skapat kryptering av lösenord samt authentication vid skapande av ny användare.
 
 Lektion 9 (16/4)
-Uppkom problem med lista igen, löst sig. Implementerar inloggning
+Möt av problem med lista igen, konsekvens av felskrivna attribut som SQL-kod inte kunde känna igen. Detta löste sig efter en lång stund av kodgranskning och sökningar efter svar på internet. I detta skede kände jag även att implementering av inloggning skulle vara rimlig. Detta för att kunna testa så att man bara ser dagar kopplade till inloggade clienten (dem man skapat själv)
 
 Lektion 10 (23/4)
-Arbetar med show för todo (visar alla sysslor för en dag), inte löst sig helt
+Arbetar med Show för todo, för att kunna visa alla sysslor för en dag. Möter ett problem där koden inte känner igen attribut i koden alls, trots att namn är rättskrivet och koden ska fungera. Detta har jag inte löst än.
 
 
 Att göra under kompletteringen:
 * Felmeddelanden och säkerhet, ex. om du inte är inloggad eller inte skriver in all data som behövs (validation, authorization)
-* Yardoc + model.rb
+* Yardoc + model.rb (MVC)
 * Ev. Förbättra anteckningar/dagbok
